@@ -1,11 +1,15 @@
 ## Setup
 
 `https://github.com/JohnstonCode/svn-scm.git`
+
 `cd svn-scm`
+
 `code .`
 
 Open the integrated terminal inside VS Code
+
 `npm install`
+
 `npm run compile`
 
 To test and debug the extension press `F5` or go to the debug menu and click `Start Debugging`
