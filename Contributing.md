@@ -1,6 +1,6 @@
 ## Setup
 
-`https://github.com/JohnstonCode/svn-scm.git`
+`git clone https://github.com/JohnstonCode/svn-scm.git`
 
 `cd svn-scm`
 
